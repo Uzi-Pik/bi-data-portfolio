@@ -1,0 +1,4 @@
+line_id,revision,supplier_id,item_id,due_on,ordered_qty,unit_price_cents
+PO100-01,1,S01,IT01,2026-03-05,100,350
+PO101-01,2,S01,IT02,2026-03-08,60,1200
+PO102-01,1,S01,IT03,2026-03-15,45,525
