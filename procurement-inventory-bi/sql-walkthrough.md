@@ -1,6 +1,6 @@
 # SQL walkthrough
 
-Start with three building blocks: `JOIN` matches rows, `GROUP BY` tells SQL what should count as one group, and `SUM` adds values within it. The report uses small views to make the steps easier to read. You do not need window functions, dbt, a cloud warehouse or a paid tool.
+The first query adds up partial deliveries for each purchase order line. The next counts the lines each supplier delivered on time and in full. A separate query checks whether stock can cover the next seven days of production.
 
 ## 1. Add up receipts before counting order lines
 
