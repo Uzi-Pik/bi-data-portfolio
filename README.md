@@ -1,6 +1,6 @@
 # BI & data portfolio
 
-Two practice projects set in a fictional factory. One answers a few reporting questions about day-to-day operations. The other shows how purchase-order updates can be loaded from CSV. Both run offline with Python 3.10+ and SQLite (included with Python). No extra software, credentials or packages are needed to run the examples.
+This repo has two practice projects built with fictional factory data: a dashboard for supplier deliveries, open orders, and stock shortages, and a tool that imports purchase order updates from CSV. Both run offline with Python 3.10+ and built-in SQLite. No extra packages or credentials are required.
 
 | Project | Start here |
 | --- | --- |
